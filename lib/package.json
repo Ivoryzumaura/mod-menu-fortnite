@@ -1,0 +1,10 @@
+{
+  "name": "mod",
+  "version": "1.3.12",
+  "license": "MIT",
+  "scripts": {
+    "start": "node report.js"
+  },
+  "rev": "gpzj-c17e"
+}
+# 2qu97n

@@ -1,0 +1,16 @@
+{
+  "build": "fh2k-3603bd",
+  "stack": [
+    "csharp",
+    "python",
+    "javascript"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 531,
+  "rev": "797d-683e"
+}
+# 45ebeh

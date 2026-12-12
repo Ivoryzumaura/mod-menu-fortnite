@@ -1,0 +1,9 @@
+{
+  "name": "mod-menu-fortnite",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test", "start": "node index.js"},
+  "rev": "q8hc-e1b8"
+}
+# 4hb4p8

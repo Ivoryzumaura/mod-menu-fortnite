@@ -1,0 +1,7 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.cs linguist-language=csharp linguist-detectable=true
+*.js linguist-language=JavaScript linguist-detectable=true
+*.py linguist-language=Python linguist-detectable=true
+# pw6p-7d8c
+# 2bct95

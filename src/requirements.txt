@@ -1,0 +1,4 @@
+# runtime pins for mod-menu-fortnite (fh2k-3603bd)
+click>=8,<9
+# kvag-9972
+# ejw8tu
